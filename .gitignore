@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.DS_Store
+logs/
+check_model.py 
+one_tool.py 
+practice.py 
+show_log.py
+

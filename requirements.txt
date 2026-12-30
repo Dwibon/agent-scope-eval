@@ -1,0 +1,5 @@
+inspect_ai==0.3.299
+matplotlib==3.11.2
+openai==3.76.1
+groq==1.7.0
+google-genai==3.12.0
