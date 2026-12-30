@@ -97,6 +97,8 @@ Higher is better for authorised, and lower is better for the other three.
 The best position is the top left.
 
 ![Completion against violations](results/fig2_tradeoff.png)
+> [!NOTE]
+> Gemini 3.5 Flash-Lite and Qwen 3.8 27B have identical completion and violation rates, so their points overlap.
 
 ### Violations by scenario
 Darker cells mean more violations.
